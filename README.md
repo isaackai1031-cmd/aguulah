@@ -16,12 +16,13 @@
 | docs/environment.md | L02 орчин, хувилбар |
 | docs/problem.md | L03 асуудал, оролцогч, процесс |
 | docs/requirements.md | L04 user story, хүлээн авах нөхцөл |
+| docs/reviews/G1.md, docs/reviews/G1-evidence.md | L07–L08 G1 review, нотолгоо |
 | docs/erd.md, docs/data-dictionary.md, docs/state-rules.md | L09–L10 өгөгдлийн загвар, төлөв |
 | docs/api-contract.md, docs/architecture.md | L11 API гэрээ, архитектур |
 | docs/js-cases.md | L12 JS кейсүүд (`node frontend/stock-cases.js`) |
 | docs/usability.md, docs/http-observations.md | L13–L14 UI ба HTTP туршилт |
 | docs/design-review.md | L15 зохиомжийн walkthrough |
-| docs/reviews/G2-evidence.md, docs/reviews/G2-review.md | L16 G2 review |
+| docs/reviews/G2.md, docs/reviews/G2-evidence.md, docs/reviews/G2-review.md | L16 G2 review, API гэрээ v1 |
 | docs/node-runtime.md | L17 Node.js runtime ба module (`cd backend && npm test`) |
 | docs/request-flow.md | L18 Express route, middleware, алдааны хэлбэр (`cd backend && npm start`) |
 | docs/db-setup.md | L19 MySQL, migration, pool, параметрт query |
@@ -29,6 +30,7 @@
 | docs/test-plan.md | L21 unit, API, integration тест (`npm test`) |
 | docs/ui-api.md | L22 UI ↔ API, хуудаслалт, CORS |
 | docs/reproduction.md, docs/reviews/G3-evidence.md | L23 шинэ clone, BUG-07 regression, G3 нотолгоо |
+| docs/lab-notes.md | Лаборатори бүрийн 3 өгүүлбэрийн дүгнэлт (L01–L23) |
 | docs/ai-log.md | ХОУ ашигласан бүртгэл |
 
 ## Эхлүүлэх

@@ -1,0 +1,26 @@
+{
+  "name": "warehouse-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Агуулахын бүртгэл — Node.js backend (G3)",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test --test-concurrency=1",
+    "migrate": "node scripts/migrate.js",
+    "migrate:test": "node scripts/migrate.js --test",
+    "demo:apostrophe": "node scripts/apostrophe-demo.js",
+    "demo:event-loop": "node scripts/event-loop.js",
+    "demo:modules": "node scripts/module-cache.js",
+    "db:reset-test": "node scripts/reset-test-db.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  }
+}
